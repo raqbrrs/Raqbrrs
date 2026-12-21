@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Raquel Barros" width="100%" />
+  <img src="./assets/banner.svg" alt="Raquel Barros" width="75%" />
 </p>
 
 <p align="center">
-  <img src="./assets/foco.svg" alt="Meu foco: back-end e APIs REST. O cliente faz o pedido, a API busca no banco de dados e devolve a resposta." width="100%" />
+  <img src="./assets/foco.svg" alt="Meu foco: back-end e APIs REST. O cliente faz o pedido, a API busca no banco de dados e devolve a resposta." width="75%" />
 </p>
 
 <p align="center">
-  <img src="./assets/inventario.svg" alt="Inventário: Java, Spring Boot, Node.js, Python, React, Angular, TypeScript, JavaScript, HTML5, CSS3, MySQL, PostgreSQL, DBeaver, Docker, n8n, Git, Postman, IntelliJ IDEA e VS Code" width="100%" />
+  <img src="./assets/inventario.svg" alt="Inventário: Java, Spring Boot, Node.js, Python, React, Angular, TypeScript, JavaScript, HTML5, CSS3, MySQL, PostgreSQL, DBeaver, Docker, n8n, Git, Postman, IntelliJ IDEA e VS Code" width="75%" />
 </p>
 
 <p align="center">
