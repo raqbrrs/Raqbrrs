@@ -19,3 +19,4 @@
   <a href="mailto:raquelbrrs07@gmail.com"><img src="./assets/botao-email.svg" alt="Email" height="36" /></a>
   <a href="https://github.com/raqbrrs?tab=repositories"><img src="./assets/botao-projetos.svg" alt="Meus projetos" height="36" /></a>
 </p>
+
